@@ -17,7 +17,7 @@ target_compile_features(hal_interfaces INTERFACE cxx_std_20)
 
 # Chip driver targets will be added here as independent libraries:
 add_subdirectory(drivers/bmi270)
-# add_subdirectory(drivers/lp5868)
+add_subdirectory(drivers/lp5868)
 
 # Only build host unit tests when this repo is configured directly (not via FetchContent)
 option(HAL_DRIVERS_BUILD_TESTS "Build host unit tests" ${PROJECT_IS_TOP_LEVEL})
